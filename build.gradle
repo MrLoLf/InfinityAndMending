@@ -45,6 +45,7 @@ java {
 }
 
 jar {
+	preserveFileTimestamps = true
 	from("LICENSE") {
 		rename { "${it}_${project.base.archivesName.get()}"}
 	}
